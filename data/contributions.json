@@ -1,17 +1,17 @@
 {
   "username": "ajaysubedi2002",
-  "generated_at": "2026-12-19T11:56:21Z",
+  "generated_at": "2026-12-20T12:02:52Z",
   "range": {
-    "start": "2025-12-14",
-    "end": "2026-12-19"
+    "start": "2025-12-21",
+    "end": "2026-12-20"
   },
-  "total_contributions": 720,
-  "active_days": 296,
+  "total_contributions": 707,
+  "active_days": 292,
   "avg_per_active_day": 2.4,
   "current_streak": {
-    "length": 4,
+    "length": 5,
     "start": "2026-12-15",
-    "end": "2026-12-18"
+    "end": "2026-12-19"
   },
   "longest_streak": {
     "length": 95,
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-12",
-      "total": 27
+      "total": 13
     },
     {
       "month": "2026-01",
@@ -73,38 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 28
+      "total": 29
     }
   ],
   "days": [
-    {
-      "date": "2025-12-14",
-      "count": 1
-    },
-    {
-      "date": "2025-12-15",
-      "count": 6
-    },
-    {
-      "date": "2025-12-16",
-      "count": 0
-    },
-    {
-      "date": "2025-12-17",
-      "count": 1
-    },
-    {
-      "date": "2025-12-18",
-      "count": 5
-    },
-    {
-      "date": "2025-12-19",
-      "count": 0
-    },
-    {
-      "date": "2025-12-20",
-      "count": 1
-    },
     {
       "date": "2025-12-21",
       "count": 1
@@ -1559,6 +1531,10 @@
     },
     {
       "date": "2026-12-19",
+      "count": 1
+    },
+    {
+      "date": "2026-12-20",
       "count": 0
     }
   ]
